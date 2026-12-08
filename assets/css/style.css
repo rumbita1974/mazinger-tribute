@@ -324,3 +324,19 @@ label { font-family: var(--head); font-size: .85rem; letter-spacing: .5px; color
   .reveal { opacity: 1; transform: none; }
 }
 html, body { overflow-x: clip; }
+
+/* ---------- credit banner (closing) ---------- */
+.credit-banner { position: relative; margin-top: 34px; padding: 30px 0 26px; text-align: center;
+  background: radial-gradient(600px 160px at 50% 0, rgba(255, 204, 0, .18), transparent 70%), linear-gradient(90deg, #12082a, #1a0d3a 50%, #12082a); overflow: hidden; }
+.credit-banner::before { content: ""; position: absolute; inset: 0 0 auto; height: 8px;
+  background: repeating-linear-gradient(-45deg, var(--yellow) 0 14px, #111 14px 28px); }
+.credit-banner::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: linear-gradient(90deg, var(--red), var(--yellow), var(--cyan), var(--magenta), var(--red)); }
+.site-footer .credit-banner .wrap { display: flex; grid-template-columns: none; align-items: center; justify-content: center; gap: clamp(14px, 4vw, 40px); }
+.cb-text { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.cb-label { font-size: .75rem; letter-spacing: .32em; text-transform: uppercase; color: var(--cyan); }
+.cb-name { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1; letter-spacing: .04em; }
+.cb-copy { font-size: .85rem; color: #fff; opacity: .85; max-width: 560px; }
+.cb-flag { font-size: clamp(1.8rem, 5vw, 2.8rem); filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .6)); animation: cbFloat 4s ease-in-out infinite; }
+.cb-flag:last-child { animation-delay: -2s; }
+@keyframes cbFloat { 50% { transform: translateY(-6px) rotate(-4deg); } }
+.site-footer:has(.credit-banner) { padding-bottom: 0; }

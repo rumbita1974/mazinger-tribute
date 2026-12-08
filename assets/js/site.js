@@ -71,7 +71,17 @@
       'Este sitio no está afiliado a ninguno de ellos. Fotos: colección privada del autor.</span></p></div>' +
       '<div><p><span lang="en">Explore</span><span lang="es">Explora</span></p><p>' +
       links.map(function (l) { return '<a href="' + l[0] + '"><span lang="en">' + l[2] + '</span><span lang="es">' + l[3] + '</span></a>'; }).join(' · ') +
-      '</p><p class="kana">スーパーロボット大好き</p></div></div>';
+      '</p><p class="kana">スーパーロボット大好き</p></div></div>' +
+      '<div class="credit-banner"><div class="wrap">' +
+      '<span class="cb-flag" title="Venezuela">🇻🇪</span>' +
+      '<div class="cb-text">' +
+      '<span class="cb-label"><span lang="en">Designed &amp; developed by</span><span lang="es">Diseñado y desarrollado por</span></span>' +
+      '<span class="cb-name chrome gold">A. GUILLEN</span>' +
+      '<span class="cb-copy">© ' + new Date().getFullYear() + ' <span lang="en">Mazinger Generation · Site design, texts &amp; photos. All rights reserved.</span>' +
+      '<span lang="es">Generación Mazinger · Diseño, textos y fotos del sitio. Todos los derechos reservados.</span></span>' +
+      '</div>' +
+      '<span class="cb-flag" title="España">🇪🇸</span>' +
+      '</div></div>';
   }
 
   // ---------- background layers ----------
