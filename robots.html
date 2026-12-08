@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot Hangar · Festival de los Robots · Mazinger Generation</title>
+<meta name="description" content="Grendizer, Kotetsu Jeeg (El Vengador), Gaiking (El Gladiador), Magne Robo Gakeen (Supermagnetrón), Starzinger (El Galáctico), UFO Dai Apolon and the Festival de los Robots.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Exo+2:wght@400;600;800&family=Noto+Sans+JP:wght@900&family=Permanent+Marker&family=Russo+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>(function(){var l;try{l=localStorage.getItem('gm-lang')}catch(e){}if(l!=='es'&&l!=='en'){l=/^es/i.test(navigator.language||'')?'es':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+
+<section class="banner halftone">
+  <div class="bg" style="background-image:url('/assets/img/collection/dragon-display-case.webp')"></div>
+  <img class="cut" data-depth="24" src="/assets/img/cutouts/gaiking-dragon-white.webp" alt="" aria-hidden="true" style="height:95%">
+  <div class="wrap reveal" style="position:relative;z-index:2">
+    <span class="kicker">ロボット格納庫</span>
+    <h1 class="chrome"><span lang="en">ROBOT HANGAR</span><span lang="es">HANGAR</span></h1>
+    <h1 class="chrome gold" style="font-size:clamp(1.6rem,4.6vw,3.4rem)"><span lang="en">THE 70s SUPER ROBOTS</span><span lang="es">DE ROBOTS</span></h1>
+    <p class="lead"><span lang="en">The giants that followed Mazinger — and the legendary TV block that brought four of them to Latin America.</span>
+    <span lang="es">Los gigantes que siguieron a Mazinger — y el legendario programa que trajo a cuatro de ellos a Latinoamérica.</span></p>
+  </div>
+</section>
+
+<!-- ============ FESTIVAL ============ -->
+<section class="section-tilt" style="background:conic-gradient(from 210deg at 80% 50%,var(--red-dark),var(--navy-2),#0b3d91,var(--red-dark))">
+  <div class="wrap grid g2" style="align-items:center">
+    <div class="reveal">
+      <span class="kicker"><span lang="en">Every afternoon, four robots</span><span lang="es">Cada tarde, cuatro robots</span></span>
+      <h2 class="chrome gold" style="font-size:clamp(2rem,5vw,3.6rem)">FESTIVAL DE LOS ROBOTS</h2>
+      <p><span lang="en">It was a children's programme that packaged four unrelated Toei robot series under one roof, alternating them rather than showing them in order. Each episode opened with the show's own theme, sung by <strong>Capitán Memo</strong>, before the series' intro. In Venezuela it was <strong>Venezolana de Televisión (VTV)</strong> that aired it during the 1980s; Chile, Peru and Colombia had their own runs.</span>
+      <span lang="es">Era un programa infantil que reunía cuatro series de robots de Toei sin relación entre sí, alternándolas en lugar de pasarlas en orden. Cada capítulo empezaba con el tema del programa, cantado por <strong>Capitán Memo</strong>, antes de la entrada de la serie. En Venezuela lo transmitió <strong>Venezolana de Televisión (VTV)</strong> durante los años 80; Chile, Perú y Colombia tuvieron sus propias emisiones.</span></p>
+      <p class="muted"><span lang="en">The same four shows reached the USA as part of Jim Terry's <em>Force Five</em>.</span><span lang="es">Las mismas cuatro series llegaron a EE. UU. dentro del paquete <em>Force Five</em> de Jim Terry.</span></p>
+    </div>
+    <div class="grid g2 reveal" style="gap:14px">
+      <a class="card tilt" href="#jeeg" style="--c1:#0a7d3b;--c2:var(--yellow);color:inherit"><span class="kana">鋼鉄ジーグ</span><h3>El Vengador</h3><p class="muted" style="margin:0">Kotetsu Jeeg · 1975</p></a>
+      <a class="card tilt" href="#gaiking" style="--c1:var(--cyan);--c2:var(--red);color:inherit"><span class="kana">ガイキング</span><h3>El Gladiador</h3><p class="muted" style="margin:0">Gaiking · 1976</p></a>
+      <a class="card tilt" href="#gakeen" style="--c1:#7a1fd8;--c2:var(--orange);color:inherit"><span class="kana">ガ・キーン</span><h3>Supermagnetrón</h3><p class="muted" style="margin:0">Magne Robo Gakeen · 1976</p></a>
+      <a class="card tilt" href="#starzinger" style="--c1:var(--magenta);--c2:var(--yellow);color:inherit"><span class="kana">スタージンガー</span><h3>El Galáctico</h3><p class="muted" style="margin:0">Starzinger · 1978</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALL ROBOTS ============ -->
+<section>
+  <div class="wrap">
+    <span class="kicker reveal"><span lang="en">Hangar inventory</span><span lang="es">Inventario del hangar</span></span>
+    <h2 class="reveal"><span lang="en">Pick your robot</span><span lang="es">Escoge tu robot</span></h2>
+    <div class="filters reveal" id="filters">
+      <button class="on" data-f="all"><span lang="en">All</span><span lang="es">Todos</span></button>
+      <button data-f="nagai">Go Nagai</button>
+      <button data-f="festival">Festival de los Robots</button>
+      <button data-f="other"><span lang="en">Other studios</span><span lang="es">Otros estudios</span></button>
+    </div>
+
+    <div class="grid g3" id="robot-grid">
+
+      <article class="card robot-card reveal" data-tags="nagai" style="--c1:var(--red);--c2:var(--blue)">
+        <a class="robo-art" href="/mazinger"><img src="/assets/img/collection/three-mazingers-top-thumb.webp" alt="Mazinger Z, Great Mazinger and Black Mazinger Z figures" loading="lazy"><span class="latam">Mazinger Z · Gran Mazinger</span></a>
+        <div class="robot-body">
+          <span class="pill hot">1972 – 1975</span><span class="pill">Go Nagai</span>
+          <h3>Mazinger Z & Great Mazinger</h3>
+          <p class="muted"><span lang="en">Where it all began. Full story, pilots and arsenal on their own page.</span><span lang="es">Donde todo empezó. Historia, pilotos y arsenal en su propia página.</span></p>
+          <a href="/mazinger"><span lang="en">Go to the Mazinger page →</span><span lang="es">Ir a la página de Mazinger →</span></a>
+        </div>
+      </article>
+
+      <article class="card robot-card reveal" id="grendizer" data-tags="nagai" style="--c1:var(--blue);--c2:var(--yellow)">
+        <div class="robo-art"><img src="/assets/img/collection/grendizer-scythe-thumb.webp" alt="Grendizer figure" loading="lazy"><span class="latam">Grendizer</span></div>
+        <div class="robot-body">
+          <span class="kana">UFOロボ グレンダイザー</span>
+          <h3>UFO Robot Grendizer</h3>
+          <p><span lang="en">Duke Fleed, prince of the planet Fleed destroyed by the Vega Empire, escapes to Earth with his robot and lives under the name Daisuke Umon — until Vega arrives. Koji Kabuto returns as his ally. A phenomenon in Italy (Goldrake), France (Goldorak) and the Arab world.</span>
+          <span lang="es">Duke Fleed, príncipe del planeta Fleed destruido por el Imperio Vega, escapa a la Tierra con su robot y vive bajo el nombre de Daisuke Umon — hasta que llega Vega. Koji Kabuto vuelve como su aliado. Un fenómeno en Italia (Goldrake), Francia (Goldorak) y el mundo árabe.</span></p>
+          <dl class="facts">
+            <dt><span lang="en">Aired</span><span lang="es">Emisión</span></dt><dd>5/10/1975 – 27/2/1977 · Fuji TV</dd>
+            <dt><span lang="en">Episodes</span><span lang="es">Episodios</span></dt><dd>74</dd>
+            <dt><span lang="en">Creator</span><span lang="es">Creador</span></dt><dd>Go Nagai · Toei Animation</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="card robot-card reveal" id="jeeg" data-tags="nagai festival" style="--c1:#0a7d3b;--c2:var(--yellow)">
+        <div class="robo-art" style="--c1:#0a7d3b;--c2:#ffd200"><span class="kana-big">鋼鉄<br>ジーグ</span><span class="latam">El Vengador</span></div>
+        <div class="robot-body">
+          <span class="pill gold">Festival</span><span class="pill">Go Nagai · Tatsuya Yasuda</span>
+          <h3>Kotetsu Jeeg</h3>
+          <p><span lang="en">Racing driver Hiroshi Shiba learns that his scientist father turned him into a cyborg. He becomes Jeeg's head, and magnetic body parts fired from the Big Shooter snap onto him to form the robot, to fight the ancient Jamatai kingdom of Queen Himika.</span>
+          <span lang="es">El piloto de carreras Hiroshi Shiba descubre que su padre científico lo convirtió en cyborg. Él se transforma en la cabeza de Jeeg, y las piezas magnéticas disparadas desde el Big Shooter se le acoplan para formar el robot, contra el antiguo reino Jamatai de la reina Himika.</span></p>
+          <dl class="facts">
+            <dt><span lang="en">Aired</span><span lang="es">Emisión</span></dt><dd>5/10/1975 – 29/8/1976 · NET</dd>
+            <dt><span lang="en">Episodes</span><span lang="es">Episodios</span></dt><dd>46</dd>
+            <dt><span lang="en">Fun fact</span><span lang="es">Dato</span></dt><dd><span lang="en">First of Takara's magnetic Magne-Robo toys</span><span lang="es">Primero de los juguetes magnéticos Magne-Robo de Takara</span></dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="card robot-card reveal" id="gaiking" data-tags="nagai festival" style="--c1:var(--cyan);--c2:var(--red)">
+        <div class="robo-art"><img src="/assets/img/collection/gaiking-dragon-saw-thumb.webp" alt="Gaiking and the Daiku Maryu sky dragon figures" loading="lazy"><span class="latam">El Gladiador</span></div>
+        <div class="robot-body">
+          <span class="pill gold">Festival</span><span class="pill"><span lang="en">Original idea: Go Nagai</span><span lang="es">Idea original: Go Nagai</span></span>
+          <h3>Dino Mech Gaiking</h3>
+          <p><span lang="en">Aliens from the planet Zela, whose world is threatened by a black hole, invade Earth. Former baseball pitcher Sanshiro Tsuwabuki pilots Gaiking, whose golden skull-shaped chest is the head of the <strong>Daikū Maryū</strong>, the giant sky dragon carrier — the first super robot with a mobile base.</span>
+          <span lang="es">Los alienígenas del planeta Zela, amenazado por un agujero negro, invaden la Tierra. El ex lanzador de béisbol Sanshiro Tsuwabuki pilotea a Gaiking, cuyo pecho dorado en forma de calavera es la cabeza del <strong>Daikū Maryū</strong>, el gigantesco dragón nodriza — el primer super robot con base móvil.</span></p>
+          <dl class="facts">
+            <dt><span lang="en">Aired</span><span lang="es">Emisión</span></dt><dd>1/4/1976 – 27/1/1977 · Fuji TV</dd>
+            <dt><span lang="en">Episodes</span><span lang="es">Episodios</span></dt><dd>44</dd>
+            <dt><span lang="en">Credited to</span><span lang="es">Acreditado a</span></dt><dd>Akio Sugino · Toei Animation</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="card robot-card reveal" id="gakeen" data-tags="festival other" style="--c1:#7a1fd8;--c2:var(--orange)">
+        <div class="robo-art" style="--c1:#5b12b8;--c2:#ff7a00"><span class="kana-big">マグネロボ<br>ガ・キーン</span><span class="latam">Supermagnetrón</span></div>
+        <div class="robot-body">
+          <span class="pill gold">Festival</span><span class="pill">Toei Animation</span>
+          <h3>Magne Robo Gakeen</h3>
+          <p><span lang="en">The third entry in Takara's Magne-Robo franchise after Jeeg: a magnetic super robot formed when its two pilots, a young man and a young woman, combine their powers.</span>
+          <span lang="es">La tercera entrega de la franquicia Magne-Robo de Takara tras Jeeg: un super robot magnético que se forma cuando sus dos pilotos, un muchacho y una muchacha, unen sus poderes.</span></p>
+          <dl class="facts">
+            <dt><span lang="en">Aired</span><span lang="es">Emisión</span></dt><dd>5/9/1976 – 26/6/1977 · TV Asahi</dd>
+            <dt><span lang="en">Episodes</span><span lang="es">Episodios</span></dt><dd>39</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="card robot-card reveal" id="starzinger" data-tags="festival other" style="--c1:var(--magenta);--c2:var(--yellow)">
+        <div class="robo-art" style="--c1:#b3127a;--c2:#ffcc00"><span class="kana-big">スター<br>ジンガー</span><span class="latam">El Galáctico</span></div>
+        <div class="robot-body">
+          <span class="pill gold">Festival</span><span class="pill">Leiji Matsumoto</span>
+          <h3>Starzinger</h3>
+          <p><span lang="en">A science-fiction “Journey to the West”: Princess Aurora travels to the Great Planet to save a dying galaxy, escorted by three cyborgs — Jan Kugo, Sa Jogo and Don Hakka. From the creator of Captain Harlock and Space Battleship Yamato.</span>
+          <span lang="es">Un “Viaje al Oeste” de ciencia ficción: la princesa Aurora viaja al Gran Planeta para salvar una galaxia moribunda, escoltada por tres cyborgs — Jan Kugo, Sa Jogo y Don Hakka. Del creador del Capitán Harlock y el acorazado Yamato.</span></p>
+          <dl class="facts">
+            <dt><span lang="en">Aired</span><span lang="es">Emisión</span></dt><dd>2/4/1978 – 1979 · Fuji TV</dd>
+            <dt><span lang="en">Episodes</span><span lang="es">Episodios</span></dt><dd><span lang="en">73 (last 9 as “Starzinger II”)</span><span lang="es">73 (los últimos 9 como “Starzinger II”)</span></dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="card robot-card reveal" id="daiapolon" data-tags="other" style="--c1:#ff7a00;--c2:var(--cyan)">
+        <div class="robo-art" style="--c1:#d85a00;--c2:#19c3ff"><span class="kana-big">UFO戦士<br>ダイアポロン</span><span class="latam">Dai Apolon</span></div>
+        <div class="robot-body">
+          <span class="pill">Eiken</span><span class="pill">TBS → Tokyo 12</span>
+          <h3>UFO Warrior Dai Apolon</h3>
+          <p><span lang="en">Sixteen-year-old Takeshi, captain of the American football team at the Blue Sky orphanage, discovers he is royalty with a “Key Energy” that commands three robots — Header, Trangur and Legger — which combine into Dai Apolon. Its helmet-like head is a nod to his sport.</span>
+          <span lang="es">Takeshi, de dieciséis años, capitán del equipo de fútbol americano del orfanato Cielo Azul, descubre que es de sangre real y que su “Energía Llave” controla tres robots — Header, Trangur y Legger — que se combinan en Dai Apolon. Su cabeza en forma de casco es un guiño a su deporte.</span></p>
+          <dl class="facts">
+            <dt><span lang="en">Aired</span><span lang="es">Emisión</span></dt><dd>6/4/1976 – 24/2/1977</dd>
+            <dt><span lang="en">Episodes</span><span lang="es">Episodios</span></dt><dd><span lang="en">47 (26 + 21 as “Dai Apolon II”)</span><span lang="es">47 (26 + 21 como “Dai Apolon II”)</span></dd>
+            <dt><span lang="en">Also known as</span><span lang="es">También</span></dt><dd>Apolon, rey del espacio · Diapolon</dd>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid g2 reveal" style="align-items:center">
+    <figure class="tv" data-lightbox="hangar" data-full="/assets/img/collection/space-dragon-attack.webp" style="cursor:zoom-in;margin:0">
+      <span class="tv-label">VTV · 198X</span>
+      <img src="/assets/img/collection/space-dragon-attack-thumb.webp" alt="Daiku Maryu sky dragon figure in attack mode" loading="lazy">
+      <figcaption style="display:none"><span lang="en">The Daikū Maryū in battle mode, drill and tail ready</span><span lang="es">El Daikū Maryū en modo de batalla, taladro y cola listos</span></figcaption>
+    </figure>
+    <div>
+      <h2><span lang="en">Your robot is missing?</span><span lang="es">¿Falta tu robot?</span></h2>
+      <p class="lead"><span lang="en">Getter Robo, Voltes V, Daltanious, Combattler V… Ask the Mecha Oracle about them, or leave a message in the guestbook telling us which one should join the hangar next.</span>
+      <span lang="es">Getter Robo, Voltes V, Daltanious, Combattler V… Pregúntale al Oráculo Mecha, o déjanos un mensaje en el libro de visitas diciendo cuál debería entrar al hangar.</span></p>
+      <div class="btn-row"><a class="btn" href="/#oracle">🤖 <span lang="en">Ask the Oracle</span><span lang="es">Preguntar al Oráculo</span></a><a class="btn ghost" href="/guestbook">✍️ <span lang="en">Guestbook</span><span lang="es">Libro de visitas</span></a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/js/site.js"></script>
+<script>
+// robot filters
+document.querySelectorAll('#filters button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('#filters button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    var f = b.dataset.f;
+    document.querySelectorAll('#robot-grid > article').forEach(function (card) {
+      card.style.display = (f === 'all' || card.dataset.tags.split(' ').indexOf(f) >= 0) ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>

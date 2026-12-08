@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guestbook · Libro de Visitas · Mazinger Generation</title>
+<meta name="description" content="Sign the virtual guestbook: where did you watch Mazinger Z and the Festival de los Robots? Firma el libro de visitas.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Exo+2:wght@400;600;800&family=Noto+Sans+JP:wght@900&family=Permanent+Marker&family=Russo+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>(function(){var l;try{l=localStorage.getItem('gm-lang')}catch(e){}if(l!=='es'&&l!=='en'){l=/^es/i.test(navigator.language||'')?'es':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+
+<section class="banner halftone" style="min-height:360px">
+  <div class="bg" style="background-image:url('/assets/img/collection/mazinger-family-case.webp')"></div>
+  <img class="cut" data-depth="18" src="/assets/img/cutouts/great-mazinger-sword.webp" alt="" aria-hidden="true">
+  <div class="wrap reveal" style="position:relative;z-index:2">
+    <span class="kicker">ゲストブック</span>
+    <h1 class="chrome"><span lang="en">GUESTBOOK</span><span lang="es">LIBRO DE VISITAS</span></h1>
+    <p class="lead"><span lang="en">Leave your mark, pilot. Where did you watch them, which robot was yours, what do you remember?</span>
+    <span lang="es">Deja tu huella, piloto. ¿Dónde los veías, cuál era tu robot, qué recuerdas?</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid g2" style="align-items:start">
+    <form class="card reveal" id="gb-form" style="--c1:var(--yellow);--c2:var(--red)" novalidate>
+      <h3><span lang="en">Sign here</span><span lang="es">Firma aquí</span> ✍️</h3>
+      <div class="form-grid">
+        <div><label for="gb-name"><span lang="en">Name or nickname</span><span lang="es">Nombre o apodo</span> *</label>
+          <input id="gb-name" name="name" maxlength="40" required data-ph-en="Koji from Caracas" data-ph-es="Koji de Caracas"></div>
+        <div><label for="gb-country"><span lang="en">Country</span><span lang="es">País</span></label>
+          <select id="gb-country" name="country"></select></div>
+        <div class="full"><label for="gb-robot"><span lang="en">Your robot</span><span lang="es">Tu robot</span></label>
+          <select id="gb-robot" name="robot"></select></div>
+        <div class="full"><label for="gb-msg"><span lang="en">Your memory</span><span lang="es">Tu recuerdo</span> *</label>
+          <textarea id="gb-msg" name="message" rows="5" maxlength="500" required data-ph-en="Every afternoon at 6 I ran home to watch Mazinger…" data-ph-es="Todas las tardes a las 6 corría a mi casa a ver Mazinger…"></textarea>
+          <small class="muted"><span id="gb-count">0</span>/500</small></div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="full"><button class="btn" type="submit">🚀 <span lang="en">Sign the book</span><span lang="es">Firmar el libro</span></button></div>
+      </div>
+      <p id="gb-status" class="note" style="display:none;margin-top:16px"></p>
+      <p class="muted" style="font-size:.82rem;margin-top:14px"><span lang="en">Your name, country, robot and message will be public. No links, please.</span><span lang="es">Tu nombre, país, robot y mensaje serán públicos. Sin enlaces, por favor.</span></p>
+    </form>
+    <div class="reveal">
+      <div class="grid g2" style="gap:14px">
+        <div class="card" style="text-align:center"><div class="stat" id="gb-total">0</div><div class="stat-label"><span lang="en">signatures</span><span lang="es">firmas</span></div></div>
+        <div class="card" style="text-align:center;--c1:var(--cyan);--c2:var(--blue)"><div class="stat" id="gb-countries">0</div><div class="stat-label"><span lang="en">countries</span><span lang="es">países</span></div></div>
+      </div>
+      <figure class="polaroid" style="--r:2deg;margin-top:26px">
+        <img src="/assets/img/collection/grendizer-gaiking-thumb.webp" alt="Grendizer and Gaiking figures" loading="lazy">
+        <figcaption><span lang="en">The pilots are waiting for your message</span><span lang="es">Los pilotos esperan tu mensaje</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <h2 class="reveal"><span lang="en">Pilot log</span><span lang="es">Bitácora de pilotos</span></h2>
+    <p id="gb-empty" class="note" style="display:none"></p>
+    <div class="entries" id="gb-entries"></div>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/js/site.js"></script>
+<script src="/assets/js/guestbook.js"></script>
+</body>
+</html>

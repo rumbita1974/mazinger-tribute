@@ -1,0 +1,8 @@
+{
+  "name": "mazinger-generation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual fan tribute to Mazinger Z, Go Nagai and the 70s super robots",
+  "engines": { "node": ">=18" }
+}
