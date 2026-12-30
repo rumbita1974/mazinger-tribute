@@ -10,7 +10,7 @@
     ['日本 Japan', '🇯🇵'], ['Philippines', '🇵🇭'], ['العالم العربي / Arab world', '🌍'], ['Other / Otro', '🌐']
   ];
   var ROBOTS = ['Mazinger Z', 'Great Mazinger', 'Grendizer', 'Kotetsu Jeeg · El Vengador', 'Gaiking · El Gladiador',
-    'Gakeen · Supermagnetrón', 'Starzinger · El Galáctico', 'Dai Apolon', 'Aphrodite A', 'Getter Robo', 'Voltes V', 'Other / Otro'];
+    'Gakeen · Supermagnetrón', 'Starzinger · El Galáctico', 'Dai Apolon', 'Aphrodite A', 'Diana A', 'Rhein X1', 'Getter Robo', 'Voltes V', 'Other / Otro'];
   var flagOf = {}; COUNTRIES.forEach(function (c) { flagOf[c[0]] = c[1]; });
 
   var form = document.getElementById('gb-form');
